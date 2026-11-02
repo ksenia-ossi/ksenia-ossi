@@ -4,8 +4,8 @@
 
 My projects below cover the full data workflow: loading raw data into PostgreSQL and exploring it, building and evaluating ML models, and documenting the results. Before 42 I worked as a QA engineer and did a Master's in International Business.
 
-- 🔎 Looking for: **Data Analyst / Data Scientist / ML internship**, 6 months, Paris (convention de stage from 42)
-- 📅 Available from: **January 2027** <!-- TODO Ksenia: check the date -->
+- 🔎 Looking for: **Data Scientist / ML / LLM internship**, 6 months, Paris (convention de stage from 42)
+- 📅 Available from: **December 2026**, flexible start
 - 🗣️ English (professional) · French (B1)
 - 📫 [LinkedIn](https://www.linkedin.com/in/ksenia-ossi)
 
